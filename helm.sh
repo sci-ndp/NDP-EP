@@ -22,7 +22,7 @@
 #  --------------------------------------------------------------------------
 set -euo pipefail
 
-NDP_EP_HELM_VERSION="${NDP_EP_HELM_VERSION:-0.2.1}"
+NDP_EP_HELM_VERSION="${NDP_EP_HELM_VERSION:-0.2.2}"
 INSTALLER="https://raw.githubusercontent.com/sci-ndp/ndp-ep-helm/ndp-ep-helm-${NDP_EP_HELM_VERSION}/helm.sh"
 
 work="$(mktemp -d)"
